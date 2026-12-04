@@ -1,1 +1,36 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RAMESH Digital Solutions - Android app, website and software development.">
+<meta name="theme-color" content="#101827">
+<title>RAMESH | Digital Solutions</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#172033;line-height:1.65}
+.wrap{width:min(1100px,92%);margin:auto}header{background:#0b1220;color:white;position:sticky;top:0;z-index:5}
+.nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-weight:800;font-size:22px}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#a9bfdc}
+nav{display:flex;gap:22px}nav a{color:#e5eefb;text-decoration:none;font-size:14px}.hero{background:linear-gradient(120deg,#0b1220,#1b416b);color:white;padding:85px 0}
+.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.1;margin:12px 0}.hero p{font-size:18px;color:#d0dced;max-width:680px}
+.eyebrow{color:#8fc4ff;font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+.btn{display:inline-block;margin:12px 10px 0 0;padding:12px 20px;border-radius:8px;background:#62aaff;color:#071426;text-decoration:none;font-weight:bold}.btn.outline{background:transparent;color:white;border:1px solid #9bb2d0}
+section{padding:70px 0}.heading{text-align:center;margin:0 auto 35px;max-width:680px}.heading h2{font-size:34px;margin:0 0 8px}.heading p,.card p,.about p{color:#64748b}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid #e3e9f2;border-radius:15px;padding:25px;box-shadow:0 8px 24px #162b4a0a}.symbol{font-size:30px;color:#1766bd}.card h3{margin:10px 0}
+.about{background:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about h2{font-size:34px;line-height:1.2}
+.contact{background:#101827;color:white}.contact .heading h2{color:white}.contact .heading p{color:#bdcadd}.contact-box{text-align:center;max-width:700px;margin:auto;background:#17243a;padding:30px;border:1px solid #344966;border-radius:16px}.contact-box a{color:#8fc4ff;font-weight:bold;overflow-wrap:anywhere}
+footer{background:#080e19;color:#b6c3d6;padding:22px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a{color:#d7e5f7;margin-left:15px}
+@media(max-width:700px){.cards,.about-grid{grid-template-columns:1fr}nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:12px}.hero{padding:60px 0}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home" style="color:white;text-decoration:none">RAMESH<small>DIGITAL SOLUTIONS</small></a><nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="eyebrow">Technology · Development · Digital Solutions</div><h1>Practical digital solutions<br>for your ideas.</h1><p>RAMESH Digital Solutions focuses on Android application development, website development and custom software solutions for individuals, businesses and organizations.</p><a class="btn" href="#services">Explore Services</a><a class="btn outline" href="#contact">Contact Us</a></div></section>
+<section id="services"><div class="wrap"><div class="heading"><h2>Our Services</h2><p>Development services designed around practical requirements and user needs.</p></div><div class="cards">
+<article class="card"><div class="symbol">▣</div><h3>Android App Development</h3><p>Android application planning, interface development, testing and maintenance support.</p></article>
+<article class="card"><div class="symbol">◎</div><h3>Website Development</h3><p>Responsive websites and web-based solutions for mobile, tablet and desktop devices.</p></article>
+<article class="card"><div class="symbol">⌘</div><h3>Software Development</h3><p>Custom software and digital tools to organize information and simplify workflows.</p></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow" style="color:#1766bd">About RAMESH</div><h2>Technology made useful and understandable.</h2><p>RAMESH provides digital development services, building software-based solutions around practical requirements.</p><p>We value clear communication, responsible development and user-friendly experiences. Each project is considered according to its scope and requirements.</p></div><div class="card"><h3>Our Approach</h3><p>✓ Understand project requirements before development.</p><p>✓ Build responsive and easy-to-use digital experiences.</p><p>✓ Test functionality and work toward reliable results.</p><p>✓ Communicate clearly about project scope and support.</p></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="heading"><h2>Contact Us</h2><p>For project enquiries, service information or business communication, contact us by email.</p></div><div class="contact-box"><h3>RAMESH Digital Solutions</h3><p>Send a short description of your requirements by email.</p><a href="mailto:rameshchandramali05@gmail.com">rameshchandramali05@gmail.com</a></div></div></section>
+</main><footer><div class="wrap foot"><span>© <span id="year"></span> RAMESH. All rights reserved.</span><span><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
